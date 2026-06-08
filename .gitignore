@@ -1,0 +1,27 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Local generated samples and analysis workspaces
+demo-samples/
+demo-workspace*/
+smoke-*/
+workspace/
+test-workspace/
+manual-workspace/
+
+# Local envs and secrets
+.venv/
+venv/
+.env
+*.env
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
